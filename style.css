@@ -1,0 +1,71 @@
+  :root {
+    --ink: #13232b;
+    --muted: #4d6069;
+    --bg: #f4f8fa;
+    --panel: #ffffff;
+    --line: #d5e0e5;
+    --cold: #2b7fa8;
+    --warm: #e8812c;
+    --cta: #0f6b4f;
+    --cta-dark: #0a5340;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Avenir Next", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.55;
+    padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px));
+  }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 0 20px; }
+  header.top { background: #ffffff; border-bottom: 1px solid var(--line); padding: calc(10px + env(safe-area-inset-top, 0px)) 0 10px; }
+  header.top .wrap { text-align: center; }
+  .logo { max-width: 100%; height: 72px; width: auto; display: inline-block; vertical-align: middle; }
+  .hero { position: relative; overflow: hidden; margin-top: 16px; padding: 30px 20px 22px; border-radius: 16px; background: #14304d; color: #ffffff; text-align: center; }
+  .hero::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 6px; background: linear-gradient(90deg, #2b7fa8, #e8812c); }
+  .hero h1 { color: #ffffff; margin-top: 4px; }
+  .hero .sub { color: #cfdde8; }
+  .hero .btn { display: flex; align-items: center; justify-content: center; gap: 10px; background: #ffffff; color: #0a4d3a; }
+  .hero .btn:hover { background: #eaf3ee; }
+  .hero .btn svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .hero .note { color: #b9cbd9; }
+  h1 { font-size: 2rem; line-height: 1.15; margin: 14px 0 12px; letter-spacing: -.01em; }
+  .sub { color: var(--muted); margin: 0 auto 22px; max-width: 30em; }
+  .btn {
+    display: block; width: 100%; padding: 18px 16px; border-radius: 14px;
+    background: var(--cta); color: #fff; text-decoration: none;
+    font-size: 1.25rem; font-weight: 700; text-align: center;
+  }
+  .btn:hover { background: var(--cta-dark); }
+  .btn:focus-visible { outline: 3px solid var(--warm); outline-offset: 3px; }
+  .note { font-size: .88rem; color: var(--muted); margin: 10px 0 0; }
+  section { padding: 30px 0 0; }
+  h2 { font-size: 1.2rem; margin: 0 0 12px; }
+  .reasons { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .reasons li { display: flex; gap: 14px; align-items: center; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; }
+  .reasons .ico { flex: none; width: 42px; height: 42px; border-radius: 50%; display: grid; place-items: center; background: #e3f0f6; }
+  .reasons svg { width: 22px; height: 22px; stroke: var(--cold); fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .reasons strong { display: block; line-height: 1.25; }
+  .reasons .d { color: var(--muted); font-size: .95rem; }
+  ol.steps { margin: 0; padding-left: 1.3em; }
+  ol.steps li { padding: 4px 0 4px 4px; }
+  .notice {
+    margin-top: 30px; padding: 14px 16px; background: var(--panel);
+    border-left: 4px solid var(--cold); font-size: .95rem;
+  }
+  footer { margin-top: 34px; padding: 22px 0 30px; border-top: 1px solid var(--line); font-size: .8rem; color: var(--muted); }
+  footer p { margin: 0 0 10px; }
+  footer a { color: var(--muted); }
+  .bar {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 10;
+    background: var(--panel); border-top: 1px solid var(--line);
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+  }
+  .bar .btn { max-width: 528px; margin: 0 auto; padding: 14px 16px; font-size: 1.1rem; }
+  .bar .btn { display: flex; align-items: center; justify-content: center; gap: 10px; }
+  .btn span { white-space: nowrap; }
+  @media (max-width: 360px) { .hero .btn { font-size: 1.1rem; padding-left: 10px; padding-right: 10px; } .bar .btn { font-size: 1rem; } }
+  .bar .btn svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
