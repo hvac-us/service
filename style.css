@@ -20,7 +20,7 @@
     line-height: 1.55;
     padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px));
   }
-  .wrap { max-width: 560px; margin: 0 auto; padding: 0 20px; }
+  .wrap { max-width: 560px; margin: 0 auto; padding: 0 auto; }
   header.top { background: #ffffff; border-bottom: 1px solid var(--line); padding: calc(10px + env(safe-area-inset-top, 0px)) 0 10px; }
   header.top .wrap { text-align: center; }
   .logo { max-width: 100%; height: 72px; width: auto; display: inline-block; vertical-align: middle; }
